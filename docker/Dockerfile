@@ -1,4 +1,4 @@
-FROM gradle:9.9.2-jdk25 AS builder
+FROM gradle:9.9.3-jdk25 AS builder
 
 # Copy local code to the container image.
 WORKDIR /app
