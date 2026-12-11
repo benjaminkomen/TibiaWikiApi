@@ -4,7 +4,7 @@
 kotlin = "2.5.0"
 spring-boot = "4.2.0"
 sonarqube = "7.6.0.18749"
-ktlint = "14.2.0"
+ktlint = "15.0.0"
 
 # Aligned with the Spring Boot 4.1.1 BOM unless noted
 slf4j = "2.0.20"
